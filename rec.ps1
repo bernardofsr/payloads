@@ -11,7 +11,7 @@
     No persistence, exploitation, credential access or data exfiltration.
 
 .AUTHOR
-    Civis Intelligence
+    BRodrigues
 
 .VERSION
     1.0
