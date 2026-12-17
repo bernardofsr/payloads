@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 
-# CIVIS Intelligence
 # Cross-platform System Reconnaissance
 # macOS / Linux
 # Version 1.0
